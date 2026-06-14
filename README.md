@@ -1,1 +1,1 @@
-# konferencii_rf
+# conference_rf
