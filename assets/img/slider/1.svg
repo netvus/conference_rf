@@ -1,0 +1,29 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" rx="36" fill="url(#paint0_linear_1_1)"/>
+<circle cx="961" cy="175" r="160" fill="url(#paint1_linear_1_1)" fill-opacity="0.55"/>
+<circle cx="202" cy="655" r="196" fill="url(#paint2_linear_1_1)" fill-opacity="0.32"/>
+<rect x="120" y="132" width="438" height="486" rx="34" fill="white" fill-opacity="0.12"/>
+<rect x="168" y="198" width="340" height="24" rx="12" fill="white" fill-opacity="0.82"/>
+<rect x="168" y="248" width="286" height="16" rx="8" fill="white" fill-opacity="0.55"/>
+<rect x="168" y="306" width="234" height="132" rx="26" fill="#A7D8FF" fill-opacity="0.55"/>
+<rect x="450" y="336" width="64" height="64" rx="18" fill="#0E3F8F" fill-opacity="0.8"/>
+<path d="M474 354H490V382H474V354Z" fill="white"/>
+<path d="M450 442C450 424.327 464.327 410 482 410C499.673 410 514 424.327 514 442V468H450V442Z" fill="white" fill-opacity="0.85"/>
+<text x="640" y="340" fill="white" font-family="Trebuchet MS, Verdana, sans-serif" font-size="62" font-weight="700">Повышение</text>
+<text x="640" y="416" fill="white" font-family="Trebuchet MS, Verdana, sans-serif" font-size="62" font-weight="700">квалификации</text>
+<text x="640" y="486" fill="#D8EDFF" font-family="Trebuchet MS, Verdana, sans-serif" font-size="28">Короткие программы для роста в профессии</text>
+<defs>
+<linearGradient id="paint0_linear_1_1" x1="68" y1="72" x2="1114" y2="760" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0E3F8F"/>
+<stop offset="1" stop-color="#16A3B7"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1_1" x1="865" y1="47" x2="1079" y2="303" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#B5E7FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1_1" x1="60" y1="485" x2="356" y2="802" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8AC7FF"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+</defs>
+</svg>

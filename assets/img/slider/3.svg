@@ -1,0 +1,19 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" rx="36" fill="url(#paint0_linear_3_1)"/>
+<circle cx="250" cy="196" r="170" fill="#0F88A7" fill-opacity="0.26"/>
+<circle cx="984" cy="616" r="214" fill="#6CC8D6" fill-opacity="0.24"/>
+<rect x="118" y="132" width="400" height="536" rx="34" fill="white" fill-opacity="0.12"/>
+<rect x="170" y="206" width="296" height="24" rx="12" fill="white" fill-opacity="0.88"/>
+<rect x="170" y="254" width="244" height="16" rx="8" fill="white" fill-opacity="0.58"/>
+<circle cx="318" cy="434" r="110" fill="#DFFBFF" fill-opacity="0.82"/>
+<path d="M282 436L306 460L360 404" stroke="#0C506A" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596" y="338" fill="white" font-family="Trebuchet MS, Verdana, sans-serif" font-size="72" font-weight="700">Охрана труда</text>
+<text x="596" y="414" fill="#DEF9FF" font-family="Trebuchet MS, Verdana, sans-serif" font-size="30">Подходит для трансляций, презентаций и мероприятий</text>
+<text x="596" y="462" fill="#DEF9FF" font-family="Trebuchet MS, Verdana, sans-serif" font-size="30">с удобным бронированием даты проведения</text>
+<defs>
+<linearGradient id="paint0_linear_3_1" x1="90" y1="80" x2="1136" y2="742" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0B3173"/>
+<stop offset="1" stop-color="#188E95"/>
+</linearGradient>
+</defs>
+</svg>

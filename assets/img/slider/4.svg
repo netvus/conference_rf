@@ -1,0 +1,21 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" rx="36" fill="url(#paint0_linear_4_1)"/>
+<circle cx="230" cy="214" r="178" fill="#7EDBFF" fill-opacity="0.2"/>
+<circle cx="942" cy="250" r="148" fill="#C7F3FF" fill-opacity="0.24"/>
+<rect x="118" y="142" width="964" height="506" rx="40" fill="white" fill-opacity="0.1"/>
+<rect x="186" y="228" width="414" height="334" rx="32" fill="#F0F8FF" fill-opacity="0.84"/>
+<rect x="238" y="286" width="174" height="20" rx="10" fill="#0E3F8F"/>
+<rect x="238" y="330" width="286" height="16" rx="8" fill="#0E3F8F" fill-opacity="0.55"/>
+<rect x="238" y="386" width="310" height="110" rx="22" fill="#CDE7FF"/>
+<path d="M666 298H956" stroke="white" stroke-width="28" stroke-linecap="round"/>
+<path d="M666 364H934" stroke="white" stroke-width="18" stroke-linecap="round" stroke-opacity="0.78"/>
+<path d="M666 416H888" stroke="white" stroke-width="18" stroke-linecap="round" stroke-opacity="0.58"/>
+<text x="664" y="506" fill="white" font-family="Trebuchet MS, Verdana, sans-serif" font-size="54" font-weight="700">Конференции.РФ</text>
+<text x="664" y="570" fill="#D9EEFF" font-family="Trebuchet MS, Verdana, sans-serif" font-size="28">Онлайн-заявка, понятные статусы и быстрое бронирование</text>
+<defs>
+<linearGradient id="paint0_linear_4_1" x1="95" y1="60" x2="1117" y2="747" gradientUnits="userSpaceOnUse">
+<stop stop-color="#123B86"/>
+<stop offset="1" stop-color="#2298D4"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" rx="36" fill="url(#paint0_linear_2_1)"/>
+<path d="M820 132C942.055 132 1041 230.945 1041 353V362C1041 484.055 942.055 583 820 583H787C664.945 583 566 484.055 566 362V353C566 230.945 664.945 132 787 132H820Z" fill="white" fill-opacity="0.12"/>
+<circle cx="282" cy="232" r="144" fill="#D9F8FF" fill-opacity="0.3"/>
+<circle cx="229" cy="566" r="214" fill="#9BE2F0" fill-opacity="0.25"/>
+<rect x="132" y="184" width="344" height="432" rx="30" fill="white" fill-opacity="0.12"/>
+<rect x="178" y="236" width="252" height="24" rx="12" fill="white" fill-opacity="0.84"/>
+<rect x="178" y="286" width="194" height="16" rx="8" fill="white" fill-opacity="0.55"/>
+<rect x="178" y="346" width="250" height="210" rx="22" fill="#DBF8FF" fill-opacity="0.7"/>
+<path d="M224 410L382 410" stroke="#1E6C8B" stroke-width="18" stroke-linecap="round"/>
+<path d="M224 456L382 456" stroke="#1E6C8B" stroke-width="18" stroke-linecap="round" stroke-opacity="0.72"/>
+<path d="M224 502L334 502" stroke="#1E6C8B" stroke-width="18" stroke-linecap="round" stroke-opacity="0.56"/>
+<text x="560" y="334" fill="white" font-family="Trebuchet MS, Verdana, sans-serif" font-size="64" font-weight="700">Профессиональная</text>
+<text x="560" y="410" fill="white" font-family="Trebuchet MS, Verdana, sans-serif" font-size="64" font-weight="700">переподготовка</text>
+<text x="560" y="482" fill="#E7FCFF" font-family="Trebuchet MS, Verdana, sans-serif" font-size="28">Осваивайте новое направление в удобном темпе</text>
+<defs>
+<linearGradient id="paint0_linear_2_1" x1="89" y1="70" x2="1123" y2="731" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0F5E7D"/>
+<stop offset="1" stop-color="#1CB5B0"/>
+</linearGradient>
+</defs>
+</svg>
